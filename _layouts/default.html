@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.clinic_name }}</title>
+<meta name="description" content="{{ site.clinic_name }}, {{ site.city }}: {{ site.tagline }}.">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="mark">+</span>{{ site.clinic_name }}</a>
+    <nav>
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/services.html' | relative_url }}">Services &amp; fees</a>
+      <a href="{{ '/about.html' | relative_url }}">About</a>
+      <a href="{{ '/contact.html' | relative_url }}">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer class="foot">
+  <div class="wrap cols">
+    <div>
+      <strong>{{ site.clinic_name }}</strong><br>
+      {{ site.address }}, {{ site.city }}, {{ site.state }} {{ site.pincode }}<br>
+      Phone {{ site.phone }} · {{ site.email }}
+    </div>
+    <div class="links">
+      <a href="{{ '/about.html' | relative_url }}">About us</a>
+      <a href="{{ '/contact.html' | relative_url }}">Contact us</a>
+      <a href="{{ '/services.html' | relative_url }}">Services &amp; fees</a>
+      <a href="{{ '/terms.html' | relative_url }}">Terms &amp; conditions</a>
+      <a href="{{ '/privacy.html' | relative_url }}">Privacy policy</a>
+      <a href="{{ '/refund.html' | relative_url }}">Refund &amp; cancellation</a>
+    </div>
+  </div>
+  <div class="wrap small">© {{ site.policy_date | slice: -4, 4 }} {{ site.legal_name }}. In an emergency, go to the nearest hospital or call 108.</div>
+</footer>
+</body>
+</html>

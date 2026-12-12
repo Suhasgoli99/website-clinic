@@ -1,0 +1,23 @@
+---
+layout: default
+title: Services & fees
+---
+<h1>Services &amp; fees</h1>
+<p>Fees are in Indian Rupees (₹) and include all taxes, if any. The fee for each visit, test or medicine is shown on
+  the printed receipt before you pay.</p>
+{% for g in site.services %}
+<h2>{{ g.group }}</h2>
+<table>
+  <tr><th>Service</th><th style="text-align:right">Fee</th></tr>
+  {% for s in g.items %}<tr><td>{{ s.name }}</td><td class="fee">{{ s.fee }}</td></tr>{% endfor %}
+</table>
+{% endfor %}
+<h2>How a visit works</h2>
+<ol>
+  <li>Register at the counter (name, age, mobile number).</li>
+  <li>Pay the consultation fee at the billing counter and get your receipt.</li>
+  <li>See the doctor. Tests or medicines, if advised, are billed at the same counter.</li>
+  <li>Lab reports are handed over at the clinic{% if site.whatsapp != "" %} or sent on WhatsApp{% endif %}.</li>
+</ol>
+<p class="note">The fees shown here may change. The fee charged is the one on the counter price list on the day of your
+  visit.</p>

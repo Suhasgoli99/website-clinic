@@ -1,0 +1,48 @@
+# ============================================================================================
+#  CLINIC DETAILS: change everything marked CHANGE, then commit. GitHub Pages rebuilds the site
+#  in about a minute. Keep the quotes "..." around each value.
+# ============================================================================================
+
+clinic_name: "CHANGE Clinic Name"                 # as patients know it
+legal_name: "CHANGE Registered business name"     # name on the PayU account / bank account / GST
+tagline: "General consultation, laboratory and pharmacy under one roof"
+doctor_name: "CHANGE Dr. Full Name, MBBS"          # leave "" to hide
+doctor_reg: ""                                     # e.g. "Reg. No. APMC 12345" (optional)
+
+address: "CHANGE Door no, Street, Area"
+city: "CHANGE Town"
+state: "CHANGE State"
+pincode: "CHANGE 000000"
+phone: "CHANGE +91 90000 00000"
+whatsapp: ""                                       # optional, e.g. "+91 90000 00000"
+email: "CHANGE clinic@example.com"
+map_link: ""                                       # optional Google Maps link to the clinic
+
+timings:
+  - days: "Monday to Saturday"
+    hours: "9:00 am to 1:00 pm, 5:00 pm to 9:00 pm"
+  - days: "Sunday"
+    hours: "9:00 am to 12:00 noon"
+
+# Services and fees shown on the site (approximate fees are fine; say "from" if they vary)
+services:
+  - group: "Consultation"
+    items:
+      - { name: "New consultation", fee: "CHANGE ₹300" }
+      - { name: "Follow-up consultation (within 7 days)", fee: "Free" }
+  - group: "Laboratory"
+    items:
+      - { name: "Complete blood count (CBC)", fee: "CHANGE ₹250" }
+      - { name: "Blood sugar (fasting / random)", fee: "CHANGE ₹80" }
+      - { name: "Other tests", fee: "As per the price list at the counter" }
+  - group: "Pharmacy"
+    items:
+      - { name: "Medicines", fee: "At MRP or below" }
+
+# Refund rules (shown on the Refund & Cancellation page)
+refund_days: "7"                                   # working days for a refund to reach the patient
+policy_date: "12 December 2026"                    # date these policies take effect
+
+# --- site settings (no need to change) ---
+lang: "en-IN"
+exclude: ["README.md", "preview.py"]

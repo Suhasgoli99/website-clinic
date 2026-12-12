@@ -1,0 +1,16 @@
+---
+layout: default
+title: About us
+---
+<h1>About us</h1>
+<p>{{ site.clinic_name }} is a clinic in {{ site.city }}, {{ site.state }}, offering out-patient consultation, a
+  laboratory and a pharmacy at one address, with a single billing counter.</p>
+{% if site.doctor_name != "" %}<p>Consultations are by <strong>{{ site.doctor_name }}</strong>{% if site.doctor_reg != "" %} ({{ site.doctor_reg }}){% endif %}.</p>{% endif %}
+<p>The clinic is run by <strong>{{ site.legal_name }}</strong>.</p>
+<h2>What we offer</h2>
+<ul>
+  <li>Consultation for adults and children (out-patient only)</li>
+  <li>Laboratory tests with printed reports</li>
+  <li>Pharmacy for prescribed medicines</li>
+</ul>
+<p class="note">We do not provide emergency or in-patient care. In an emergency, go to the nearest hospital or call 108.</p>

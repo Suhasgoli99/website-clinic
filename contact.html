@@ -1,0 +1,16 @@
+---
+layout: default
+title: Contact us
+---
+<h1>Contact us</h1>
+<div class="cards">
+  <div class="card"><h3>Address</h3><p>{{ site.address }}<br>{{ site.city }}, {{ site.state }} {{ site.pincode }}{% if site.map_link != "" %}<br><a href="{{ site.map_link }}">Open in Google Maps</a>{% endif %}</p></div>
+  <div class="card"><h3>Phone</h3><p><a href="tel:{{ site.phone | remove: ' ' }}">{{ site.phone }}</a>{% if site.whatsapp != "" %}<br>WhatsApp {{ site.whatsapp }}{% endif %}</p></div>
+  <div class="card"><h3>Email</h3><p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p></div>
+</div>
+<h2>Timings</h2>
+<table>
+  {% for t in site.timings %}<tr><td>{{ t.days }}</td><td>{{ t.hours }}</td></tr>{% endfor %}
+</table>
+<h2>Billing questions and refunds</h2>
+<p>Call or email us with your receipt number. We reply within 2 working days. Business name: {{ site.legal_name }}.</p>
