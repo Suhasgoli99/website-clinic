@@ -3,19 +3,19 @@
 #  in about a minute. Keep the quotes "..." around each value.
 # ============================================================================================
 
-clinic_name: "CHANGE Clinic Name"                 # as patients know it
-legal_name: "CHANGE Registered business name"     # name on the PayU account / bank account / GST
+clinic_name: "Medical clinic"                 # as patients know it
+legal_name: "Suhas Goli"     # name on the PayU account / bank account / GST
 tagline: "General consultation, laboratory and pharmacy under one roof"
-doctor_name: "CHANGE Dr. Full Name, MBBS"          # leave "" to hide
+doctor_name: "Dr Suhitha"          # leave "" to hide
 doctor_reg: ""                                     # e.g. "Reg. No. APMC 12345" (optional)
 
-address: "CHANGE Door no, Street, Area"
-city: "CHANGE Town"
-state: "CHANGE State"
-pincode: "CHANGE 000000"
-phone: "CHANGE +91 90000 00000"
+address: "Kakinada, Main Road"
+city: "Kakinada"
+state: "Andhra Pradesh"
+pincode: "533437"
+phone: "7095016888"
 whatsapp: ""                                       # optional, e.g. "+91 90000 00000"
-email: "CHANGE clinic@example.com"
+email: "golisuhas@gmail.com"
 map_link: ""                                       # optional Google Maps link to the clinic
 
 timings:
