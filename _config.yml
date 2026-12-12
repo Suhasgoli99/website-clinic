@@ -3,19 +3,19 @@
 #  in about a minute. Keep the quotes "..." around each value.
 # ============================================================================================
 
-clinic_name: "CHANGE Clinic Name"                 # as patients know it
-legal_name: "CHANGE Registered business name"     # name on the PayU account / bank account / GST
+clinic_name: "Endo Care clinic"                 # as patients know it
+legal_name: "Endo Care clinic"     # name on the PayU account / bank account / GST
 tagline: "General consultation, laboratory and pharmacy under one roof"
-doctor_name: "CHANGE Dr. Full Name, MBBS"          # leave "" to hide
+doctor_name: "Dr Suhitha"          # leave "" to hide
 doctor_reg: ""                                     # e.g. "Reg. No. APMC 12345" (optional)
 
-address: "CHANGE Door no, Street, Area"
-city: "CHANGE Town"
-state: "CHANGE State"
-pincode: "CHANGE 000000"
-phone: "CHANGE +91 90000 00000"
+address: "Main Road, Kakinada"
+city: "Kakinada"
+state: "Andhra Pradesh"
+pincode: "533437"
+phone: "7095016888"
 whatsapp: ""                                       # optional, e.g. "+91 90000 00000"
-email: "CHANGE clinic@example.com"
+email: "golisuhas@gmail.com"
 map_link: ""                                       # optional Google Maps link to the clinic
 
 timings:
@@ -28,12 +28,12 @@ timings:
 services:
   - group: "Consultation"
     items:
-      - { name: "New consultation", fee: "CHANGE ₹300" }
+      - { name: "New consultation", fee: "₹300" }
       - { name: "Follow-up consultation (within 7 days)", fee: "Free" }
   - group: "Laboratory"
     items:
-      - { name: "Complete blood count (CBC)", fee: "CHANGE ₹250" }
-      - { name: "Blood sugar (fasting / random)", fee: "CHANGE ₹80" }
+      - { name: "Complete blood count (CBC)", fee: "₹250" }
+      - { name: "Blood sugar (fasting / random)", fee: "₹80" }
       - { name: "Other tests", fee: "As per the price list at the counter" }
   - group: "Pharmacy"
     items:
